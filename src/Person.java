@@ -3,18 +3,18 @@ public class Person {
     private String lastName;
     private String sex;
     private String dateOfBirth;
-    private String placeOfBirth;
+    private String address;
     private String phoneNumber;
 
     public Person() {
 
     }
-    public Person(String firstName, String lastName, String sex, String dateOfBirth, String placeOfBirth, String phoneNumber) {
+    public Person(String firstName, String lastName, String sex, String dateOfBirth, String address, String phoneNumber) {
         this.firstName = firstName;
         this.lastName = lastName;
         this.sex = sex;
         this.dateOfBirth = dateOfBirth;
-        this.placeOfBirth = placeOfBirth;
+        this.address = address;
         this.phoneNumber = phoneNumber;
     }
 
@@ -34,8 +34,8 @@ public class Person {
         return dateOfBirth;
     }
 
-    public String getPlaceOfBirth() {
-        return placeOfBirth;
+    public String getAddress() {
+        return address;
     }
 
     public String getPhoneNumber() {
@@ -58,8 +58,8 @@ public class Person {
         this.dateOfBirth = dateOfBirth;
     }
 
-    public void setPlaceOfBirth(String placeOfBirth) {
-        this.placeOfBirth = placeOfBirth;
+    public void setAddress(String address) {
+        this.address = address;
     }
 
     public void setPhoneNumber(String phoneNumber) {

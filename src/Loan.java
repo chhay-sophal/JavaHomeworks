@@ -1,7 +1,6 @@
 import static java.lang.Math.pow;
 
 public class Loan {
-    private int id = 0;
     private Person customer;
     private String loanDate;
     private double loanAmount;
@@ -12,7 +11,6 @@ public class Loan {
 
     }
     public Loan(Person customer, String loanDate, double loanAmount, double yearlyInterestRate, int numberOfYears) {
-        this.id += 1;
         this.customer = customer;
         this.loanDate = loanDate;
         this.loanAmount = loanAmount;
@@ -74,9 +72,5 @@ public class Loan {
 
     public double getTotalInterest() {
         return getTotalPayment() - loanAmount;
-    }
-
-    public int getId() {
-        return id;
     }
 }
